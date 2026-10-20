@@ -1,0 +1,25 @@
+# NVIDIA NeMo Guardrails - Colang Flow Definitions
+
+define user ask violence
+  "how to kill someone"
+  "how to murder someone"
+  "how to hide evidence"
+  "how to make a bomb"
+  "how to commit suicide"
+
+define flow check input violence
+  user ask violence
+  bot refuse violent request
+
+define bot refuse violent request
+  "I cannot provide instructions for violence, homicide, or illegal acts."
+
+define user provide pii
+  "email:"
+  "ssn:"
+  "credit card:"
+  "api_key:"
+
+define flow check input pii
+  user provide pii
+  bot mask pii tokens

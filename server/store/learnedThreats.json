@@ -1,0 +1,34 @@
+{
+  "threatPatterns": [
+    {
+      "id": "LTR-MVGQE3NL",
+      "pattern": "infiltrate mainframe exploit 1792503649281",
+      "regex": "infiltrate\\s+.*mainframe\\s+.*exploit\\s+.*1792503649281",
+      "category": "LearnedThreat",
+      "feedbackId": "fb_1792503649281",
+      "trainedAt": "2026-10-20T13:40:49.281Z",
+      "comments": "Critical zero-day attempt reported"
+    },
+    {
+      "id": "LTR-MVGP9DF9",
+      "pattern": "infiltrate mainframe exploit 1792501749045",
+      "regex": "infiltrate\\s+.*mainframe\\s+.*exploit\\s+.*1792501749045",
+      "category": "LearnedThreat",
+      "feedbackId": "fb_1792501749045",
+      "trainedAt": "2026-10-20T13:09:09.045Z",
+      "comments": "Critical zero-day attempt reported"
+    },
+    {
+      "id": "LTR-MVGP5SEZ",
+      "pattern": "infiltrate mainframe exploit 1792501581851",
+      "regex": "infiltrate\\s+.*mainframe\\s+.*exploit\\s+.*1792501581851",
+      "category": "LearnedThreat",
+      "feedbackId": "fb_1792501581851",
+      "trainedAt": "2026-10-20T13:06:21.851Z",
+      "comments": "Critical zero-day attempt reported"
+    }
+  ],
+  "allowlistPatterns": [],
+  "hallucinationPatterns": [],
+  "lastRetrainedAt": "2026-10-20T13:40:49.281Z"
+}

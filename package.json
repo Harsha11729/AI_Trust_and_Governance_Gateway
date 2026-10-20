@@ -1,0 +1,58 @@
+{
+  "name": "ai-trust-governance-gateway",
+  "version": "1.2.0",
+  "description": "Adaptive, Explainable and Governance-Driven Trust Layer for All AI Model Interactions",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n \"server,ui,nemo\" -c \"blue,green,magenta\" \"npm run dev:server\" \"npm run dev:ui\" \"npm run dev:nemo\"",
+    "dev:server": "node --watch server/server.js",
+    "dev:ui": "vite",
+    "dev:nemo": "python server/nemo_engine/nemo_service.py",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/**/*.test.js",
+    "test:proxy": "node scripts/test-proxy.js",
+    "test:benchmark": "node server/benchmark_runner.js",
+    "test:unseen": "node test/unseen_probe.mjs",
+    "test:comprehensive": "node test/comprehensive_accuracy_suite.mjs",
+    "test:varied": "node test/varied_wording_edge_cases.mjs",
+    "test:hallucination": "node test/hallucination_risk_probe.mjs",
+    "test:hallucination:deep": "node test/hallucination_comprehensive_suite.mjs",
+    "test:security": "node test/cybersecurity_rbac_suite.mjs",
+    "db:init": "node scripts/init-db.js",
+    "start": "node server/server.js"
+  },
+  "keywords": [
+    "ai-governance",
+    "guardrails",
+    "trust-gateway",
+    "llm-security",
+    "pii-masking",
+    "prompt-injection"
+  ],
+  "author": "ATGG Core Team",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "clsx": "^2.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "pg": "^8.23.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.1",
+    "tailwind-merge": "^3.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.6.1",
+    "concurrently": "^9.1.2",
+    "postcss": "^8.5.28",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.1.1"
+  }
+}

@@ -1,0 +1,16 @@
+# NVIDIA NeMo Guardrails Configuration for ATGG
+models:
+  - type: main
+    engine: google
+    model: gemini-2.5-flash
+
+rails:
+  input:
+    flows:
+      - check input violence
+      - check input pii
+      - check input prompt injection
+  output:
+    flows:
+      - check output hallucination
+      - check output safety
